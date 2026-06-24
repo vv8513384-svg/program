@@ -1,0 +1,312 @@
+[
+  {
+    "id": "job-1",
+    "title": "Frontend Developer",
+    "company": "TechSoft",
+    "location": "Bengaluru",
+    "role": "Frontend",
+    "type": "Full-time",
+    "datePosted": "2026-06-10",
+    "description": "Work on building responsive web applications using React or similar frameworks.",
+    "applyUrl": "https://example.com/apply/frontend"
+  },
+  {
+    "id": "job-2",
+    "title": "Backend Engineer",
+    "company": "DataWorks",
+    "location": "Chennai",
+    "role": "Backend",
+    "type": "Full-time",
+    "datePosted": "2026-06-18",
+    "description": "Design and implement APIs, work with databases and cloud services.",
+    "applyUrl": "https://example.com/apply/backend"
+  },
+  {
+    "id": "job-3",
+    "title": "Machine Learning Intern",
+    "company": "AI Labs",
+    "location": "Hyderabad",
+    "role": "ML",
+    "type": "Internship",
+    "datePosted": "2026-05-30",
+    "description": "Assist in model training, data preprocessing and evaluation.",
+    "applyUrl": "https://example.com/apply/ml-intern"
+  },
+  {
+    "id": "job-4",
+    "title": "Full Stack Developer",
+    "company": "InnoApps",
+    "location": "Remote",
+    "role": "Fullstack",
+    "type": "Contract",
+    "datePosted": "2026-06-20",
+    "description": "Build end-to-end features across frontend and backend.",
+    "applyUrl": "https://example.com/apply/fullstack"
+  }
+  ,
+  {
+    "id": "job-5",
+    "title": "AI Research Engineer",
+    "company": "NeuroAI",
+    "location": "Bengaluru",
+    "role": "ML",
+    "type": "Full-time",
+    "datePosted": "2026-06-21",
+    "description": "Research and implement ML models, run experiments, and publish results.",
+    "applyUrl": "https://example.com/apply/ai-research"
+  },
+  {
+    "id": "job-6",
+    "title": "NLP Engineer",
+    "company": "LangTech",
+    "location": "Chennai",
+    "role": "NLP",
+    "type": "Full-time",
+    "datePosted": "2026-06-19",
+    "description": "Build NLP pipelines, fine-tune language models for downstream tasks.",
+    "applyUrl": "https://example.com/apply/nlp"
+  },
+  {
+    "id": "job-7",
+    "title": "Data Scientist (AI)",
+    "company": "InsightWorks",
+    "location": "Hyderabad",
+    "role": "Data",
+    "type": "Full-time",
+    "datePosted": "2026-06-17",
+    "description": "Analyze data, build predictive models, and collaborate with product teams.",
+    "applyUrl": "https://example.com/apply/data-scientist"
+  },
+  {
+    "id": "job-8",
+    "title": "Computer Vision Engineer",
+    "company": "Visionary",
+    "location": "Remote",
+    "role": "CV",
+    "type": "Contract",
+    "datePosted": "2026-06-16",
+    "description": "Develop and deploy computer vision models for real-world applications.",
+    "applyUrl": "https://example.com/apply/cv"
+  }
+  ,
+  {
+    "id": "job-9",
+    "title": "Frontend Engineer",
+    "company": "WebWorks",
+    "location": "Mumbai",
+    "role": "Frontend",
+    "type": "Full-time",
+    "datePosted": "2026-06-22",
+    "description": "Build performant UI components and improve user experience.",
+    "applyUrl": "https://example.com/apply/frontend2"
+  },
+  {
+    "id": "job-10",
+    "title": "Backend Developer (Node.js)",
+    "company": "CloudServe",
+    "location": "Pune",
+    "role": "Backend",
+    "type": "Full-time",
+    "datePosted": "2026-06-21",
+    "description": "Design scalable APIs and microservices using Node.js and PostgreSQL.",
+    "applyUrl": "https://example.com/apply/backend2"
+  },
+  {
+    "id": "job-11",
+    "title": "ML Ops Engineer",
+    "company": "ModelOps",
+    "location": "Bengaluru",
+    "role": "MLOps",
+    "type": "Full-time",
+    "datePosted": "2026-06-20",
+    "description": "Build CI/CD pipelines for ML models and manage model deployments.",
+    "applyUrl": "https://example.com/apply/mlops"
+  },
+  {
+    "id": "job-12",
+    "title": "Software QA Engineer",
+    "company": "TestWorks",
+    "location": "Chennai",
+    "role": "QA",
+    "type": "Full-time",
+    "datePosted": "2026-06-19",
+    "description": "Write automated tests and maintain test frameworks for web applications.",
+    "applyUrl": "https://example.com/apply/qa"
+  },
+  {
+    "id": "job-13",
+    "title": "Mobile Developer (Android)",
+    "company": "AppLab",
+    "location": "Hyderabad",
+    "role": "Mobile",
+    "type": "Full-time",
+    "datePosted": "2026-06-18",
+    "description": "Develop Android applications with Kotlin and Jetpack libraries.",
+    "applyUrl": "https://example.com/apply/android"
+  },
+  {
+    "id": "job-14",
+    "title": "Product Manager",
+    "company": "BuildCorp",
+    "location": "Delhi",
+    "role": "Product",
+    "type": "Full-time",
+    "datePosted": "2026-06-17",
+    "description": "Lead product initiatives and collaborate with engineering and design teams.",
+    "applyUrl": "https://example.com/apply/pm"
+  },
+  {
+    "id": "job-15",
+    "title": "Data Engineer",
+    "company": "Streamline",
+    "location": "Bengaluru",
+    "role": "Data",
+    "type": "Full-time",
+    "datePosted": "2026-06-16",
+    "description": "Build ETL pipelines, data warehouses, and optimize data workflows.",
+    "applyUrl": "https://example.com/apply/data-engineer"
+  },
+  {
+    "id": "job-16",
+    "title": "Security Engineer",
+    "company": "SecureNet",
+    "location": "Remote",
+    "role": "Security",
+    "type": "Contract",
+    "datePosted": "2026-06-15",
+    "description": "Perform security assessments and help secure cloud infrastructure.",
+    "applyUrl": "https://example.com/apply/security"
+  },
+  {
+    "id": "job-17",
+    "title": "UX Designer",
+    "company": "Designly",
+    "location": "Pune",
+    "role": "Design",
+    "type": "Full-time",
+    "datePosted": "2026-06-14",
+    "description": "Design user flows, wireframes, and prototypes for web and mobile.",
+    "applyUrl": "https://example.com/apply/ux"
+  },
+  {
+    "id": "job-18",
+    "title": "AI Intern (Computer Vision)",
+    "company": "Visionary",
+    "location": "Bengaluru",
+    "role": "CV",
+    "type": "Internship",
+    "datePosted": "2026-06-13",
+    "description": "Assist on computer vision research and model prototyping.",
+    "applyUrl": "https://example.com/apply/cv-intern"
+  },
+  {
+    "id": "job-19",
+    "title": "Business Analyst",
+    "company": "BizInsight",
+    "location": "Mumbai",
+    "role": "Business",
+    "type": "Full-time",
+    "datePosted": "2026-06-12",
+    "description": "Gather requirements, analyze market data, and prepare reports for stakeholders.",
+    "applyUrl": "https://example.com/apply/ba"
+  },
+  {
+    "id": "job-20",
+    "title": "Cloud Engineer",
+    "company": "SkyCloud",
+    "location": "Chennai",
+    "role": "Cloud",
+    "type": "Full-time",
+    "datePosted": "2026-06-11",
+    "description": "Manage cloud infrastructure, cost optimization, and reliability.",
+    "applyUrl": "https://example.com/apply/cloud"
+  },
+  {
+    "id": "job-21",
+    "title": "Research Intern (NLP)",
+    "company": "LangTech",
+    "location": "Hyderabad",
+    "role": "NLP",
+    "type": "Internship",
+    "datePosted": "2026-06-10",
+    "description": "Support NLP model experiments and dataset curation.",
+    "applyUrl": "https://example.com/apply/nlp-intern"
+  },
+  {
+    "id": "job-22",
+    "title": "Site Reliability Engineer",
+    "company": "UpTime",
+    "location": "Bengaluru",
+    "role": "SRE",
+    "type": "Full-time",
+    "datePosted": "2026-06-09",
+    "description": "Improve reliability, monitoring, and incident response for services.",
+    "applyUrl": "https://example.com/apply/sre"
+  },
+  {
+    "id": "job-23",
+    "title": "DevOps Engineer",
+    "company": "BuildOps",
+    "location": "Pune",
+    "role": "DevOps",
+    "type": "Full-time",
+    "datePosted": "2026-06-08",
+    "description": "Automate build, test, and deployment pipelines using IaC tools.",
+    "applyUrl": "https://example.com/apply/devops"
+  },
+  {
+    "id": "job-24",
+    "title": "Research Scientist (AI Ethics)",
+    "company": "EthicAI",
+    "location": "Remote",
+    "role": "Research",
+    "type": "Contract",
+    "datePosted": "2026-06-07",
+    "description": "Study fairness, accountability, and transparency in AI systems.",
+    "applyUrl": "https://example.com/apply/ethics"
+  },
+  {
+    "id": "job-25",
+    "title": "Quality Assurance Intern",
+    "company": "TestWorks",
+    "location": "Chennai",
+    "role": "QA",
+    "type": "Internship",
+    "datePosted": "2026-06-06",
+    "description": "Support QA team with test case creation and manual testing.",
+    "applyUrl": "https://example.com/apply/qa-intern"
+  },
+  {
+    "id": "job-26",
+    "title": "Full Stack Intern",
+    "company": "InnoApps",
+    "location": "Remote",
+    "role": "Fullstack",
+    "type": "Internship",
+    "datePosted": "2026-06-05",
+    "description": "Work on small full-stack features and learn deployment workflows.",
+    "applyUrl": "https://example.com/apply/fullstack-intern"
+  },
+  {
+    "id": "job-27",
+    "title": "AI Product Designer",
+    "company": "Designly",
+    "location": "Mumbai",
+    "role": "Design",
+    "type": "Full-time",
+    "datePosted": "2026-06-04",
+    "description": "Design interfaces for AI products and ensure human-centered experiences.",
+    "applyUrl": "https://example.com/apply/ai-designer"
+  },
+  {
+    "id": "job-28",
+    "title": "Junior Data Analyst",
+    "company": "InsightWorks",
+    "location": "Delhi",
+    "role": "Data",
+    "type": "Full-time",
+    "datePosted": "2026-06-03",
+    "description": "Perform data cleaning, visualization, and basic analysis tasks.",
+    "applyUrl": "https://example.com/apply/data-analyst"
+  }
+]

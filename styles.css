@@ -1,0 +1,119 @@
+:root{
+    --bg: #F8F9FA; /* background neutral */
+    --card: #FFFFFF;
+    --accent: #007BFF; /* primary blue */
+    --accent-2: #0056d6;
+    --muted: #6B7280;
+    --text: #0B1220;
+    --overlay: rgba(0,0,0,0.04);
+    --glass: rgba(255,255,255,0.6);
+}
+
+/* Dark theme */
+[data-theme="dark"]{
+    --bg: #121212;
+    --card: #1B1B1B;
+    --accent: #4AA3FF;
+    --muted: #9AA6B2;
+    --text: #E6EEF8;
+    --overlay: rgba(0,0,0,0.6);
+    --glass: rgba(255,255,255,0.04);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);transition:background .22s,color .22s}
+
+/* Header / Nav */
+header{padding:18px 26px;border-bottom:1px solid rgba(0,0,0,0.04);backdrop-filter: blur(6px);background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+.topnav{display:flex;align-items:center;gap:18px;justify-content:space-between}
+.brand h1{margin:0;font-size:20px;letter-spacing:0.2px}
+.nav-links{list-style:none;margin:0;padding:0;display:flex;gap:10px;align-items:center}
+.nav-links a{color:var(--text);text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;transition:all .18s}
+.nav-links a:hover{background:var(--glass);transform:translateY(-1px)}
+.nav-links a.active{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(0,123,255,0.12)}
+.menu-toggle{display:none;background:transparent;border:none;padding:6px 8px;border-radius:6px}
+
+/* Controls */
+.controls{display:flex;gap:12px;padding:20px 18px;align-items:center;flex-wrap:wrap}
+.controls input,.controls select{padding:12px 14px;border:1px solid rgba(15,23,36,0.06);border-radius:12px;background:var(--card);color:var(--text);box-shadow:inset 0 -1px 0 rgba(0,0,0,0.02)}
+.controls input::placeholder{color:var(--muted)}
+.controls select#sort{width:150px}
+.controls button{padding:10px 14px;background:var(--accent);color:#fff;border:none;border-radius:12px;cursor:pointer;display:flex;align-items:center;gap:8px;box-shadow:0 8px 20px rgba(11,18,32,0.06);transition:transform .14s,box-shadow .14s}
+.controls button:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(11,18,32,0.08)}
+.controls .theme-toggle{background:transparent;color:var(--text);border:1px solid rgba(0,0,0,0.06);padding:8px 12px;border-radius:10px}
+
+/* Accent variant for subtle gradients */
+.btn-ghost{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(0,0,0,0.04)}
+.btn-accent-2{background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 12px 30px rgba(0,123,255,0.12)}
+
+/* Focus states */
+button:focus, a:focus, input:focus, select:focus, textarea:focus{outline:none;box-shadow:0 0 0 4px rgba(0,123,255,0.08)}
+
+.badge{background:var(--card);color:var(--accent);padding:3px 8px;border-radius:999px;font-size:13px;border:1px solid rgba(0,0,0,0.06)}
+
+/* Layout */
+main{display:grid;grid-template-columns:1fr 320px;gap:18px;padding:12px 20px}
+@media(max-width:1000px){ main{grid-template-columns:1fr} }
+
+.jobs-wrap{display:flex;flex-direction:column}
+.jobs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding:10px}
+.job{background:var(--card);padding:16px;border-radius:14px;border:1px solid rgba(0,0,0,0.04);box-shadow:0 10px 30px rgba(6,10,15,0.04);transition:transform .16s,box-shadow .16s}
+.job:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(6,10,15,0.06)}
+.job h3{margin:0 0 10px;font-size:17px}
+.job .meta{font-size:13px;color:var(--muted);margin-bottom:10px}
+.job .desc{font-size:14px;color:var(--muted);margin-bottom:14px}
+.job .actions{display:flex;gap:10px}
+.job button{padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);background:transparent;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.job button.primary{background:var(--accent);color:#fff;border:none;box-shadow:0 8px 20px rgba(0,123,255,0.12)}
+.job .bookmark{background:linear-gradient(90deg,#fff8ef,#fff3e6);border:1px solid #ffd6a5}
+
+.sidebar{position:sticky;top:20px;background:transparent;padding:12px}
+.card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(0,0,0,0.04);margin-bottom:14px;box-shadow:0 8px 20px rgba(6,10,15,0.03)}
+.card h4{margin:0 0 10px}
+.card h4{margin:0 0 8px}
+
+.empty-state{padding:28px;text-align:center;color:var(--muted)}
+.empty-state .emoji{font-size:40px;margin-bottom:8px}
+
+.pagination{display:flex;gap:10px;align-items:center;justify-content:center;padding:16px}
+.pagination button{padding:8px 12px;border-radius:8px;border:1px solid rgba(0,0,0,0.06);background:var(--card);cursor:pointer}
+.pagination span{font-size:14px;color:var(--muted)}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:var(--overlay);z-index:60}
+.modal[aria-hidden="false"]{display:flex}
+.modal-content{width:92%;max-width:820px;background:var(--card);padding:22px;border-radius:14px;position:relative;color:var(--text);box-shadow:0 24px 60px rgba(6,10,15,0.12)}
+
+/* Print styles for cleaner exported pages / email-friendly view */
+@media print{
+    body{background:#fff;color:#000}
+    header, .nav-links, .controls, .pagination, .job .actions, .menu-toggle, .theme-toggle, .badge, .post-job { display: none !important }
+    main{grid-template-columns:1fr !important;padding:0}
+    .jobs{grid-template-columns:1fr !important;gap:8px;padding:0}
+    .job{box-shadow:none;border:1px solid #eee;border-radius:4px;padding:12px}
+    .card{box-shadow:none;border:none}
+}
+
+/* Email helper styles (inline-friendly rules) */
+@media (max-width:600px){
+    .controls input, .controls select{width:100%}
+    .nav-links{display:none}
+}
+.close{position:absolute;right:10px;top:8px;background:transparent;border:none;font-size:22px;cursor:pointer}
+
+/* Responsive nav */
+@media(max-width:760px){
+    .menu-toggle{display:inline-flex}
+    .nav-links{position:absolute;top:64px;right:12px;background:var(--card);flex-direction:column;box-shadow:0 8px 24px rgba(0,0,0,0.12);padding:10px;border-radius:8px;display:none}
+    .nav-links.open{display:flex}
+    main{padding:8px}
+}
+
+/* small helpers */
+.muted{color:var(--muted)}
+.small{font-size:13px}
+
+/* Empty state helper */
+.no-results{padding:24px;border-radius:8px;border:1px dashed rgba(0,0,0,0.06);background:linear-gradient(180deg,var(--card),transparent)}

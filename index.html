@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Placement Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="topnav">
+      <div class="brand"><h1>Placement Portal</h1></div>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" id="navHome">Home</a></li>
+        <li><a href="#jobs" id="navJobs">Jobs</a></li>
+        <li><a href="#companies" id="navCompanies">Companies</a></li>
+        <li><a href="#about" id="navAbout">About</a></li>
+        <li><a href="#contact" id="navContact">Contact</a></li>
+        <li><a href="#" id="navSaved">Saved</a></li>
+        <li><button id="postJobBtn" class="post-job">Post Job</button></li>
+        <li><button id="themeToggle" aria-label="Toggle theme" class="theme-toggle">🌙 Dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input id="search" placeholder="Search by keyword, company..." aria-label="Search jobs" />
+      <select id="role">
+        <option value="">All Roles</option>
+      </select>
+      <select id="location">
+        <option value="">All Locations</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="newest">Newest</option>
+        <option value="oldest">Oldest</option>
+      </select>
+      <button id="showSaved">Saved Jobs <span id="savedCount" class="badge">0</span></button>
+    </section>
+
+    <section id="jobs" class="jobs"></section>
+    <div class="pagination" id="pagination">
+      <button id="prevPage">‹ Prev</button>
+      <span id="pageInfo">Page 1</span>
+      <button id="nextPage">Next ›</button>
+    </div>
+    <section id="companies" class="page-section">
+      <h2>Companies</h2>
+      <p>List or info about companies will appear here.</p>
+    </section>
+    <section id="about" class="page-section">
+      <h2>About</h2>
+      <p>This Placement Portal helps students discover internships and jobs, filter by role and location, view details, and save/bookmark opportunities. It is designed for quick exploration and to support placement cell activities.</p>
+      <ul>
+        <li><strong>Mission:</strong> Make opportunities discoverable and easy to evaluate.</li>
+        <li><strong>Who it's for:</strong> Students, placement officers, and companies posting roles.</li>
+        <li><strong>How to use:</strong> Use search, filters, and Save to shortlist jobs; use Post Job to add listings (admin or faculty).</li>
+      </ul>
+    </section>
+    <section id="contact" class="page-section">
+      <h2>Contact</h2>
+      <p>Contact details for the placement cell.</p>
+      <ul>
+        <li>Phone: 9042104505</li>
+        <li>Email: <a href="mailto:vv8513384@gmail.com">vv8513384@gmail.com</a></li>
+      </ul>
+    </section>
+    <section id="faq" class="page-section">
+      <h2>FAQ</h2>
+      <ol>
+        <li><strong>How do I apply?</strong> Click the "Apply / More" link in a job's details to go to the employer's application page.</li>
+        <li><strong>Can I save jobs?</strong> Yes — click "Save" to bookmark a job. Saved jobs are stored in your browser localStorage.</li>
+        <li><strong>How do I post a job?</strong> Use the "Post Job" button in the menu to submit a job. Posted jobs appear immediately in the list.</li>
+        <li><strong>Are bookmarks synced across devices?</strong> Not yet — bookmarks are stored locally per browser. We can add account sync later.</li>
+        <li><strong>How are jobs filtered?</strong> Use the role and location dropdowns and the search box to narrow results. Sort by date to see newest first.</li>
+        <li><strong>Who can contact the placement cell?</strong> Use the contact details above for placement-related queries.</li>
+      </ol>
+    </section>
+    <section id="resources" class="page-section">
+      <h2>Resources</h2>
+      <ul>
+        <li><a href="https://www.freecodecamp.org" target="_blank">FreeCodeCamp — coding practice</a></li>
+        <li><a href="https://www.hackerrank.com" target="_blank">HackerRank — interview practice</a></li>
+        <li><a href="https://www.geeksforgeeks.org" target="_blank">GeeksforGeeks — algorithms & interview guides</a></li>
+        <li><a href="https://www.careeronestop.org" target="_blank">CareerOneStop — resume tips</a></li>
+        <li><a href="https://paperswithcode.com" target="_blank">Papers With Code — ML papers and code</a></li>
+        <li><a href="https://developers.google.com/machine-learning/crash-course" target="_blank">Google ML Crash Course</a></li>
+      </ul>
+    </section>
+    <section id="glossary" class="page-section">
+      <h2>AI / Tech Glossary</h2>
+      <dl>
+        <dt>Machine Learning (ML)</dt>
+        <dd>Algorithms that learn patterns from data to make predictions or decisions.</dd>
+        <dt>Natural Language Processing (NLP)</dt>
+        <dd>Field of AI focused on understanding and generating human language.</dd>
+        <dt>Large Language Model (LLM)</dt>
+        <dd>A neural network trained on large text corpora to generate or understand language (e.g., GPT).</dd>
+        <dt>Dataset</dt>
+        <dd>A collection of data used to train and evaluate models.</dd>
+        <dt>Model Evaluation</dt>
+        <dd>Methods (accuracy, F1, ROC) used to measure model performance.</dd>
+        <dt>Deployment</dt>
+        <dd>Making a trained model available to users (APIs, services).</dd>
+      </dl>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="postModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closePostModal" class="close">×</button>
+      <div id="postBody">
+        <h2>Post a Job</h2>
+        <form id="postForm">
+          <input name="title" placeholder="Job title" required />
+          <input name="company" placeholder="Company" required />
+          <input name="location" placeholder="Location" required />
+          <input name="role" placeholder="Role" required />
+          <textarea name="description" placeholder="Short description" rows="4" required></textarea>
+          <input name="applyUrl" placeholder="Apply URL" />
+          <button type="submit">Post</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
